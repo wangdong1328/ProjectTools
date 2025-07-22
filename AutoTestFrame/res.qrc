@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/style/style.qss</file>
+        <file>res/icon/combo_box.png</file>
+        <file>res/icon/radio_button.png</file>
+        <file>res/icon/radio_button_select.png</file>
+        <file>res/icon/check_box.png</file>
+        <file>res/icon/check_box_selected.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,547 @@
+/* 全局样式 */
+* {
+    font-family: "Microsoft YaHei", "SimHei", "Arial";
+    font-size: 14px;
+}
+
+/* 主窗口和背景 */
+QMainWindow, QDialog {
+    background-color: #f5f6f7;
+}
+
+QWidget {
+    color: #333333;
+    background-color: #f5f6f7;
+}
+
+/* 按钮样式 */
+QPushButton {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #4a86e8, stop:1 #3a76d8);
+    color: white;
+    border: 1px solid #3a76d8;
+    border-radius: 5px;
+    padding: 6px 12px;
+    min-height: 24px;
+    outline: none; /* 去除按钮焦点虚线 */
+}
+
+QPushButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5a96f8, stop:1 #4a86e8);
+}
+
+QPushButton:pressed {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #3a76d8, stop:1 #2a66c8);
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #888888;
+    border: 1px solid #bbbbbb;
+}
+
+/* 特定功能按钮样式 */
+QPushButton#pushButton_start {
+    background-color: #28a745;
+    border: 2px solid #218838;
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_start:hover {
+    background-color: #36b356;
+}
+
+QPushButton#pushButton_start:pressed {
+    background-color: #1e7e34;
+}
+
+QPushButton#pushButton_delete {
+    background-color: #dc3545; 
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_delete:hover {
+    background-color: #bb2d3b; 
+}
+
+QPushButton#pushButton_delete:pressed {
+    background-color: #b02a37; 
+}
+
+QPushButton#pushButton_insert, QPushButton#pushButton_add {
+    background-color: #198754; 
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_insert:hover, QPushButton#pushButton_add:hover {
+    background-color: #157347; 
+}
+
+QPushButton#pushButton_insert:pressed, QPushButton#pushButton_add:pressed {
+    background-color: #146c43; 
+}
+
+QPushButton#pushButton_complete {
+    background-color: #4CAF50; 
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_complete:hover {
+    background-color: #45a049; 
+}
+
+QPushButton#pushButton_complete:pressed {
+    background-color: #3d8b40; 
+}
+
+QPushButton#pushButton_exit {
+    background-color: #f44336; 
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_exit:hover {
+    background-color: #d32f2f; 
+}
+
+QPushButton#pushButton_exit:pressed {
+    background-color: #b71c1c; 
+}
+
+QPushButton#pushButton_append {
+    background-color: #20c997; 
+    font-weight: bold;
+    min-width: 100px;
+}
+
+QPushButton#pushButton_append:hover {
+    background-color: #1aa178; 
+}
+
+QPushButton#pushButton_append:pressed {
+    background-color: #198b6d; 
+}
+
+/* 文本框样式 */
+QLineEdit {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 5px;
+    background-color: white;
+    selection-background-color: #4a86e8;
+    selection-color: white;
+    outline: none; /* 去除文本框焦点虚线 */
+}
+
+QLineEdit:focus {
+    border: 1px solid #4a86e8;
+    background-color: #ffffff;
+}
+
+/* 下拉框样式 */
+QComboBox {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 5px;
+    background-color: white;
+    combobox-popup: 0;
+    outline: none; /* 移除下拉框本身焦点虚线 */
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 20px;
+    border-left-width: 1px;
+    border-left-color: #cccccc;
+    border-left-style: solid;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fafafa, stop:1 #f0f0f0);
+    outline: none; /* 移除下拉按钮虚线 */
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #cccccc;
+    selection-background-color: #4a86e8;
+    selection-color: white;
+    background-color: white;
+    outline: none; /* 移除下拉列表整体虚线 */
+    show-decoration-selected: 0; /* 禁用选中项装饰虚线 */
+}
+
+QComboBox:editable {
+    background: white;
+}
+
+QComboBox:!editable, QComboBox::drop-down:editable {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fafafa, stop:1 #f0f0f0);
+}
+
+QComboBox:!editable:on, QComboBox::drop-down:editable:on {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #e0e0e0, stop:1 #f0f0f0);
+}
+
+QComboBox::down-arrow {
+    image: url(:/res/icon/combo_box.png);  
+    width: 10px;
+    height: 10px;
+}
+
+/* 下拉列表项样式：选中时忽略悬停 */
+QComboBox QAbstractItemView::item:hover {
+    background-color: #e6f0ff; 
+    color: #333333; 
+    outline: none;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QComboBox QAbstractItemView::item:selected,
+QComboBox QAbstractItemView::item:selected:hover {
+    background-color: #4a86e8;
+    color: white;
+    outline: none;
+}
+
+/* 滑块样式 */
+QSlider::groove:horizontal {
+    border: 1px solid #bbb;
+    background: white;
+    height: 10px;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #4a86e8, stop:1 #3a76d8);
+    border: 1px solid #5c5c5c;
+    width: 18px;
+    margin: -4px 0;
+    border-radius: 8px;
+    outline: none; /* 去除滑块焦点虚线 */
+}
+
+/* 进度条样式 */
+QProgressBar {
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+QProgressBar::chunk {
+    background-color: #4a86e8;
+    width: 20px;
+}
+
+/* 滚动条样式（修改为灰色） */
+QScrollBar:horizontal {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 滚动条背景（浅灰色） */
+    height: 15px;
+    margin: 0px 16px 0 16px;
+    outline: none;
+}
+
+QScrollBar::handle:horizontal {
+    background: qlineargradient(y1:0, x1:0, y2:1, x2:0, stop:0 #999999, stop:1 #777777); /* 滑块渐变（灰色） */
+    min-width: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:horizontal {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 箭头按钮背景（浅灰色） */
+    width: 14px;
+    subcontrol-position: right;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:horizontal {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 箭头按钮背景（浅灰色） */
+    width: 14px;
+    subcontrol-position: left;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:horizontal, QScrollBar::down-arrow:horizontal {
+    width: 0px;
+    height: 0px;
+}
+
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: none;
+}
+
+QScrollBar:vertical {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 滚动条背景（浅灰色） */
+    width: 15px;
+    margin: 16px 0 16px 0;
+    outline: none;
+}
+
+QScrollBar::handle:vertical {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #999999, stop:1 #777777); /* 滑块渐变（灰色） */
+    min-height: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:vertical {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 箭头按钮背景（浅灰色） */
+    height: 14px;
+    subcontrol-position: bottom;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:vertical {
+    border: 1px solid #cccccc;
+    background: #e0e0e0; /* 箭头按钮背景（浅灰色） */
+    height: 14px;
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
+    width: 0px;
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* 表格样式：选中时忽略悬停 */
+QTableView {
+    gridline-color: #e0e0e0;
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 2px;
+    outline: none; /* 去除表格焦点虚线 */
+}
+
+QTableView::item {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    padding: 4px;
+    outline: none; /* 去除单元格虚线 */
+}
+
+QTableView::item:hover {
+    background-color: #f0f7ff;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QTableView::item:selected,
+QTableView::item:selected:hover {
+    background-color: #4a86e8;
+    color: white;
+}
+
+QHeaderView::section {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fafafa, stop:1 #f0f0f0);
+    border: 1px solid #cccccc;
+    padding: 4px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 2px;
+    outline: none;
+}
+
+/* 菜单样式：选中时忽略悬停 */
+QMenuBar {
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #cccccc;
+    outline: none;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 5px 10px;
+}
+
+QMenuBar::item:hover {
+    background-color: #e0e0e0;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QMenuBar::item:selected,
+QMenuBar::item:selected:hover {
+    background-color: #e0e0e0;
+}
+
+QMenu {
+    background-color: white;
+    border: 1px solid #cccccc;
+    margin: 2px;
+    outline: none; /* 去除菜单虚线 */
+}
+
+QMenu::item {
+    padding: 2px 20px 2px 20px;
+    outline: none; /* 去除菜单项虚线 */
+}
+
+QMenu::item:hover {
+    background-color: #e6f0ff;
+    color: #333333;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QMenu::item:selected,
+QMenu::item:selected:hover {
+    background-color: #4a86e8;
+    color: white;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 2px 0;
+}
+
+/* 标签页样式：选中时忽略悬停 */
+QTabWidget::pane {
+    border: 1px solid #cccccc;
+    background-color: #f5f6f7;
+    top: 1px;
+    outline: none;
+}
+
+QTabBar::tab {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #fafafa, stop:1 #f0f0f0);
+    border: 1px solid #cccccc;
+    border-bottom: none;
+    padding: 5px 10px;
+    margin-right: -1px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    outline: none; /* 去除标签页虚线 */
+}
+
+QTabBar::tab:hover {
+    background-color: #e6f0ff;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QTabBar::tab:selected,
+QTabBar::tab:selected:hover {
+    background-color: #f5f6f7;
+    border-color: #cccccc;
+}
+
+QTabBar::tab:last {
+    margin-right: 0;
+}
+
+/* 分组框样式 */
+QGroupBox {
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding-top: 10px;
+    outline: none;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 5px;
+    font-weight: bold;
+    background-color: #f5f6f7;
+}
+
+/* 单选框和复选框样式：选中时忽略悬停 */
+QRadioButton::indicator, QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    outline: none; /* 去除选框虚线 */
+}
+
+QRadioButton:hover, QCheckBox:hover {
+    color: #4a86e8;
+}
+/* 关键：选中项即使悬停也保持选中样式 */
+QRadioButton:checked, QRadioButton:checked:hover,
+QCheckBox:checked, QCheckBox:checked:hover {
+    color: #333333; /* 选中后恢复默认文本色，忽略悬停效果 */
+}
+
+QRadioButton::indicator::unchecked {
+    image: url(:/res/icon/radio_button.png);  
+}
+
+QRadioButton::indicator::checked {
+    image: url(:/res/icon/radio_button_select.png);  
+}
+
+QCheckBox::indicator::unchecked {
+    image: url(:/res/icon/check_box.png);  
+}
+
+QCheckBox::indicator::checked {
+    image: url(:/res/icon/check_box_selected.png);  
+}
+
+/* QListWidget 和 QListView 样式：选中时忽略悬停 */
+QListWidget, QListView {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: white;
+    padding: 2px;
+    show-decoration-selected: 0; /* 禁用选中装饰虚线 */
+    outline: none; /* 去除控件本身虚线 */
+}
+
+QListWidget::item, QListView::item {
+    padding: 5px 8px;
+    border-radius: 2px;
+    border: 1px solid transparent;
+    outline: none; /* 去除项本身虚线 */
+}
+
+/* 未选中项的悬停样式 */
+QListWidget::item:hover, QListView::item:hover {
+    background-color: #e6f0ff;
+    color: #000000;
+    border: 1px solid #c0d0e0;
+    padding-left: 6px;
+}
+
+/* 关键：选中项即使悬停也保持选中样式 */
+QListWidget::item:selected,
+QListWidget::item:selected:hover,
+QListView::item:selected,
+QListView::item:selected:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #5a96f8, stop:1 #4a86e8);
+    color: white;
+    border: 1px solid #3a76d8; 
+}
+
+QListWidget::item:focus, QListView::item:focus {
+    border: 1px solid transparent; /* 移除焦点虚线 */
+}
+
+QListWidget::item:disabled, QListView::item:disabled {
+    color: #999999;
+    background-color: #f5f5f5;
+}
+
+/* 列表项交替颜色（可选） */
+QListView::item:alternate, QListWidget::item:alternate {
+    background-color: #f9f9f9;
+}
+
+/* QScrollArea 样式 */
+QScrollArea {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #f5f6f7;
+    padding: 2px;
+    outline: none; /* 去除滚动区域虚线 */
+}
+
+QScrollArea::viewport {
+    background-color: #f5f6f7;
+    border: none;
+}
