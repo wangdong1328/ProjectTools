@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/icon/current.png</file>
+        <file>res/icon/pause.png</file>
+        <file>res/icon/settings.png</file>
+        <file>res/icon/start.png</file>
+        <file>res/icon/previous.png</file>
+        <file>res/icon/Clearup.png</file>
+    </qresource>
+</RCC>

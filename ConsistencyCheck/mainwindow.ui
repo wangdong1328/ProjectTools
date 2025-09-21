@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>805</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>一致性检查工具</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QGroupBox" name="groupBox">
+      <property name="title">
+       <string/>
+      </property>
+      <layout class="QFormLayout" name="formLayout">
+       <item row="0" column="0">
+        <widget class="QPushButton" name="pushButton_previous">
+         <property name="text">
+          <string>变更前源代码路径：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEdit_previous"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QPushButton" name="pushButton_current">
+         <property name="text">
+          <string>变更后源代码路径：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineEdit_current"/>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QListWidget" name="listWidget_report"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>805</width>
+     <height>17</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextUnderIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="action_previous"/>
+   <addaction name="action_current"/>
+   <addaction name="separator"/>
+   <addaction name="action_settings"/>
+   <addaction name="separator"/>
+   <addaction name="action_start"/>
+   <addaction name="action_clear"/>
+  </widget>
+  <action name="action_previous">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/res/icon/previous.png</normaloff>:/res/icon/previous.png</iconset>
+   </property>
+   <property name="text">
+    <string>变更前源代码</string>
+   </property>
+   <property name="toolTip">
+    <string>变更前源代码</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_current">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/res/icon/current.png</normaloff>:/res/icon/current.png</iconset>
+   </property>
+   <property name="text">
+    <string>变更后源代码</string>
+   </property>
+   <property name="toolTip">
+    <string>变更后源代码</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_settings">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/res/icon/settings.png</normaloff>:/res/icon/settings.png</iconset>
+   </property>
+   <property name="text">
+    <string>配置参数</string>
+   </property>
+   <property name="toolTip">
+    <string>配置参数</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_start">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/res/icon/start.png</normaloff>:/res/icon/start.png</iconset>
+   </property>
+   <property name="text">
+    <string>开始生成报告</string>
+   </property>
+   <property name="toolTip">
+    <string>开始生成报告</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_clear">
+   <property name="icon">
+    <iconset resource="res.qrc">
+     <normaloff>:/res/icon/Clearup.png</normaloff>:/res/icon/Clearup.png</iconset>
+   </property>
+   <property name="text">
+    <string>清理</string>
+   </property>
+   <property name="toolTip">
+    <string>清理</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>
